@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prometeon Industrial - Engine Real</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+</head>
+<body>
+<header class="top">
+  <div>
+    <small>SISTEMA OPERACIONAL INDUSTRIAL</small>
+    <h1>Prometeon Industrial</h1>
+  </div>
+  <button class="ghost" onclick="logout()">Sair</button>
+</header>
+
+<nav class="menu">
+  <button data-view="dashboard" class="active">Dashboard</button>
+  <button data-view="tasks">Pendências</button>
+  <button data-view="materiais">Materiais</button>
+  <button data-view="programacao">Programação</button>
+  <button data-view="gestor">Gestão</button>
+</nav>
+
+<main id="app"></main>
+
+<script src="app.js"></script>
+</body>
+</html>
